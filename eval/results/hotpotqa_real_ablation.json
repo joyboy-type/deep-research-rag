@@ -1,0 +1,44 @@
+{
+  "dataset": "hotpot_qa (distractor, validation)",
+  "seed": 42,
+  "num_samples": 150,
+  "faithfulness_samples": 40,
+  "corpus_articles": 1490,
+  "models": {
+    "embedding": "BAAI/bge-m3",
+    "reranker": "BAAI/bge-reranker-v2-m3",
+    "llm": "Qwen/Qwen3-8B"
+  },
+  "variants": [
+    {
+      "name": "Baseline (Fixed Chunk + Dense BGE-M3)",
+      "context_recall_at_5": 0.8767,
+      "both_hops_recall_at_5": 0.76,
+      "mrr_at_5": 0.9333,
+      "ragas_faithfulness": 0.8104,
+      "avg_latency_ms": 32.97
+    },
+    {
+      "name": "Improved 1 (Parent-Child + BGE-M3 & BM25 + RRF)",
+      "context_recall_at_5": 0.8367,
+      "both_hops_recall_at_5": 0.68,
+      "mrr_at_5": 0.9241,
+      "ragas_faithfulness": 0.8167,
+      "avg_latency_ms": 35.4
+    },
+    {
+      "name": "Full (+ BGE-Reranker-v2-m3 + Dedup + Rewrite)",
+      "context_recall_at_5": 0.9433,
+      "both_hops_recall_at_5": 0.8867,
+      "mrr_at_5": 0.99,
+      "ragas_faithfulness": 0.7937,
+      "avg_latency_ms": 121.2
+    }
+  ],
+  "faithfulness_context_budget_chars": 2000,
+  "faithfulness_before_truncation_fix_c600": {
+    "Baseline (Fixed Chunk + Dense BGE-M3)": 0.85,
+    "Improved 1 (Parent-Child + BGE-M3 & BM25 + RRF)": 0.8229,
+    "Full (+ BGE-Reranker-v2-m3 + Dedup + Rewrite)": 0.8129
+  }
+}

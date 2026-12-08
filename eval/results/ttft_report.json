@@ -1,0 +1,46 @@
+{
+  "mode": "asgi",
+  "endpoint": "/api/v1/research/stream",
+  "levels": [
+    {
+      "concurrency": 1,
+      "total_requests": 1,
+      "success_rate": 1.0,
+      "ttft_p50_ms": 356.24,
+      "ttft_p95_ms": 356.24,
+      "e2e_p50_ms": 356.27,
+      "e2e_p95_ms": 356.27,
+      "throughput_rps": 2.81
+    },
+    {
+      "concurrency": 5,
+      "total_requests": 5,
+      "success_rate": 1.0,
+      "ttft_p50_ms": 354.61,
+      "ttft_p95_ms": 354.86,
+      "e2e_p50_ms": 354.63,
+      "e2e_p95_ms": 354.89,
+      "throughput_rps": 14.07
+    },
+    {
+      "concurrency": 10,
+      "total_requests": 10,
+      "success_rate": 1.0,
+      "ttft_p50_ms": 370.48,
+      "ttft_p95_ms": 371.48,
+      "e2e_p50_ms": 370.51,
+      "e2e_p95_ms": 371.51,
+      "throughput_rps": 26.85
+    },
+    {
+      "concurrency": 20,
+      "total_requests": 20,
+      "success_rate": 1.0,
+      "ttft_p50_ms": 455.75,
+      "ttft_p95_ms": 469.14,
+      "e2e_p50_ms": 455.88,
+      "e2e_p95_ms": 469.17,
+      "throughput_rps": 42.26
+    }
+  ]
+}

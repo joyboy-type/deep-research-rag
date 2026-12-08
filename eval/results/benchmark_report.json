@@ -1,0 +1,43 @@
+{
+  "mode": "offline",
+  "corpus_docs": 10,
+  "indexed_parents": 10,
+  "indexed_children": 26,
+  "eval_queries": 16,
+  "top_k": 3,
+  "results": [
+    {
+      "config_name": "Baseline (Dense Only)",
+      "top_k": 3,
+      "sample_count": 16,
+      "doc_recall_at_k": 0.7812,
+      "fact_recall_at_k": 0.8646,
+      "context_precision_at_k": 0.5417,
+      "mrr_at_k": 0.625,
+      "parent_redundancy_rate": 0.2292,
+      "avg_latency_ms": 0.26
+    },
+    {
+      "config_name": "Hybrid (Dense + BM25 + RRF)",
+      "top_k": 3,
+      "sample_count": 16,
+      "doc_recall_at_k": 0.9062,
+      "fact_recall_at_k": 0.9375,
+      "context_precision_at_k": 0.7083,
+      "mrr_at_k": 0.9167,
+      "parent_redundancy_rate": 0.3125,
+      "avg_latency_ms": 0.56
+    },
+    {
+      "config_name": "Hybrid + Rerank + Dedup",
+      "top_k": 3,
+      "sample_count": 16,
+      "doc_recall_at_k": 1.0,
+      "fact_recall_at_k": 1.0,
+      "context_precision_at_k": 0.4792,
+      "mrr_at_k": 1.0,
+      "parent_redundancy_rate": 0.0,
+      "avg_latency_ms": 3.19
+    }
+  ]
+}

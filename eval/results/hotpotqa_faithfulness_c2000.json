@@ -1,0 +1,331 @@
+{
+  "context_budget_chars": 2000,
+  "n_samples": 40,
+  "summary": {
+    "baseline": 0.8104,
+    "hybrid": 0.8167,
+    "full": 0.7937
+  },
+  "samples": [
+    {
+      "id": "5a7a567255429941d65f25bd",
+      "question": "What was Iqbal F. Qadir on when he participated in an attack on a radar station located on western shore of the Okhamandal Peninsula?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Iqbal F. Qadir was on a flotilla that attacked the radar station in Dwarka, India, during the second war with India [1]. The radar station was located on the western shore of the Okhamandal Peninsula [2]."
+    },
+    {
+      "id": "5abca1a55542993a06baf937",
+      "question": "When did the park at which Tivolis Koncertsal is located open?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 0.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The park at which Tivolis Koncertsal is located, Tivoli Gardens, opened on 15 August 1843 [2]."
+    },
+    {
+      "id": "5a73977d554299623ed4ac08",
+      "question": "What is the shared country of ancestry between Art Laboe and Scout Tufankjian?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Art Laboe and Scout Tufankjian share Armenian ancestry [1][2]."
+    },
+    {
+      "id": "5ab514c05542991779162d72",
+      "question": "The school in which the Wilmslow Show is held is designated as what?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The school in which the Wilmslow Show is held is designated as a Centre of Excellence [2]."
+    },
+    {
+      "id": "5add2b435542990d50227e11",
+      "question": "Who will Billy Howle be seen opposite in the upcoming British drama film directed by Dominic Cooke?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 0.6666666666666666,
+      "faithfulness_full_c2000": 0.75,
+      "full_answer_c2000": "Billy Howle will be seen opposite Saoirse Ronan in the upcoming British drama film \"On Chesil Beach\" directed by Dominic Cooke [1][2]."
+    },
+    {
+      "id": "5a88d6df554299206df2b377",
+      "question": "What animated movie, starring Danny Devito, featured music written and produced by Kool Kojak?",
+      "faithfulness_baseline_c2000": 0.0,
+      "faithfulness_hybrid_c2000": 0.5,
+      "faithfulness_full_c2000": 0.5,
+      "full_answer_c2000": "The animated movie featuring Danny Devito and music written and produced by Kool Kojak is The Lorax [2]."
+    },
+    {
+      "id": "5ae6b6065542991bbc976168",
+      "question": "Out of the actors who have played the role of Luc Deveraux in the Universal Soldier franchise, which actor has also starred in the movies Holby City, Doctor Strange, the Bourne Ultimatum and Zero Dark Thirty?",
+      "faithfulness_baseline_c2000": 0.5,
+      "faithfulness_hybrid_c2000": 0.5,
+      "faithfulness_full_c2000": 0.0,
+      "full_answer_c2000": "The actor who has played Luc Deveraux and also starred in Holby City, Doctor Strange, The Bourne Ultimatum, and Zero Dark Thirty is Scott Adkins [3]."
+    },
+    {
+      "id": "5ae531ee5542990ba0bbb1ff",
+      "question": "Tommy's Honour was a drama film that included the actor who found success with what 2016 BBC miniseries?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 0.5,
+      "faithfulness_full_c2000": 0.5,
+      "full_answer_c2000": "Jack Lowden, who portrayed Young Tom Morris in Tommy's Honour, found success with the 2016 BBC miniseries \"War & Peace\" [2]."
+    },
+    {
+      "id": "5a8aa5835542996c9b8d5f4e",
+      "question": "Which rock band chose its name by drawing it out of a hat, Switchfoot or Midnight Oil?",
+      "faithfulness_baseline_c2000": 0.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Midnight Oil chose its name by drawing it out of a hat [1]. Switchfoot's name was not selected this way [2]."
+    },
+    {
+      "id": "5ab82d095542990e739ec853",
+      "question": "\"Tunak\", is a bhangra/pop love song by an artist born in which year ?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The artist born in 1967, Daler Mehndi, created the song \"Tunak\" [1][2]."
+    },
+    {
+      "id": "5ae4c01e55429913cc2044f3",
+      "question": "Which Captain launched the attack which led to more casualties than any other incident in the war fought between the settlers of the nascent colony of New Netherland and the native Lenape population?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Captain John Underhill launched the attack which led to more casualties than any other incident in the war, known as the Pound Ridge massacre [2]."
+    },
+    {
+      "id": "5a89fea655429970aeb701eb",
+      "question": "In which film did Emilio Estevez star in in the same year as Nightmares",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Emilio Estevez starred in \"Nightmares\" in 1983 [2], and he also appeared in \"The Outsiders\" in the same year [1]."
+    },
+    {
+      "id": "5a80cf4c55429938b61421f6",
+      "question": "What was the concept of the business Eric S .Pistorius worked for after being an attorney?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The context provided does not mention Eric S. Pistorius working for a business after being an attorney; it only states he was a Circuit court Judge and previously an attorney specializing in personal injury, litigation, criminal defense, and collections [1]."
+    },
+    {
+      "id": "5a89b1de5542992e4fca8378",
+      "question": "Which port city lies approximately 25 km north of the Lingnan Fine Arts Museum?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The port city approximately 25 km north of the Lingnan Fine Arts Museum is Keelung [2]."
+    },
+    {
+      "id": "5a8778d25542994846c1cd89",
+      "question": "Has Stefan Edberg won more events than  Édouard Roger-Vasselin?",
+      "faithfulness_baseline_c2000": 0.75,
+      "faithfulness_hybrid_c2000": 0.8333333333333334,
+      "faithfulness_full_c2000": 0.6666666666666666,
+      "full_answer_c2000": "Stefan Edberg has won more events than Édouard Roger-Vasselin. Edberg has won six Grand Slam singles titles, three Grand Slam men's doubles titles, and numerous other titles, while Roger-Vasselin has only won one Grand Slam men's doubles title [1][2]."
+    },
+    {
+      "id": "5a77897f55429949eeb29edc",
+      "question": " Jason Regler, stated that he had the idea for the flashing wristbands during a song built around which instrument ?",
+      "faithfulness_baseline_c2000": 0.0,
+      "faithfulness_hybrid_c2000": 0.5,
+      "faithfulness_full_c2000": 0.5,
+      "full_answer_c2000": "Jason Regler had the idea for the flashing wristbands during the song \"Fix You,\" which is built around an organ [2]."
+    },
+    {
+      "id": "5ae0132d55429925eb1afc00",
+      "question": " The Soul of Buddha is a 1918 American silent romance film shot in a borough  that is the western terminus of what?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The Soul of Buddha was shot in Fort Lee, New Jersey, which is the western terminus of the George Washington Bridge [2]."
+    },
+    {
+      "id": "5a7129685542994082a3e5fa",
+      "question": "Which \"Blackzilians\" fighter is currently competing in the Middleweight division of Ultimate Fighting Championship?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 0.0,
+      "faithfulness_full_c2000": 0.5,
+      "full_answer_c2000": "Vitor Belfort is the \"Blackzilian\" fighter currently competing in the Middleweight division of the Ultimate Fighting Championship [2][1]."
+    },
+    {
+      "id": "5ae762835542997b22f6a711",
+      "question": "Were was the Mexican state after which there is Villa Unión, Sinaloa located? ",
+      "faithfulness_baseline_c2000": 0.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 0.0,
+      "full_answer_c2000": "The Mexican state after which Villa Unión, Sinaloa is named is Coahuila [2]."
+    },
+    {
+      "id": "5ae2f5b955429928c423957e",
+      "question": "What language, traditionally written with the ancient Libyco-Berber script, is closely related to the Tumzabt and Teggargrent languages?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 0.6666666666666666,
+      "full_answer_c2000": "The answer is Berber, as it is traditionally written with the ancient Libyco-Berber script and is closely related to the Tumzabt and Teggargrent languages [1][2]."
+    },
+    {
+      "id": "5a81018755429938b6142287",
+      "question": "Who is the fictional head of a British Secret Service division and for which a one-time missionary was the inspiration for?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The fictional head of a British Secret Service division, Q, was inspired by Charles Fraser-Smith, a one-time missionary [1]."
+    },
+    {
+      "id": "5ae7b271554299540e5a564d",
+      "question": "Phillip Pullman's book set in a parallel universe featuring a character named Lyra Belacqua was put into audio in what year?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 0.5,
+      "faithfulness_full_c2000": 0.0,
+      "full_answer_c2000": "The book \"Northern Lights,\" featuring Lyra Belacqua, was put into audio in 1995 [1]."
+    },
+    {
+      "id": "5a89a74e554299669944a562",
+      "question": "Who directed the second film in a British series of action comedy film parodying the James Bond secret agent genre with comedy similar to Rowan Atkinson's Mr. Bean character?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The second film in the British series of action comedy parodying the James Bond genre, \"Johnny English Reborn,\" was directed by Oliver Parker [2]."
+    },
+    {
+      "id": "5adcceda5542990d50227d31",
+      "question": "George Gershwin is an American Composer and Judith Weir is a composer from which country?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Judith Weir is a composer from the United Kingdom [2]."
+    },
+    {
+      "id": "5a7518cb55429916b0164259",
+      "question": "What Was the name of Juan Manuel Márquez's  WBO champion holding younger brother?",
+      "faithfulness_baseline_c2000": 0.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 0.0,
+      "full_answer_c2000": "The name of Juan Manuel Márquez's WBO champion holding younger brother is Rafael Márquez [1]."
+    },
+    {
+      "id": "5ab9180b5542991b5579f0f3",
+      "question": "The Running Man Brothers is a South Korean pop duo. Kim Jong-kook is one member and he is from what country?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Kim Jong-kook is from South Korea [1][2]."
+    },
+    {
+      "id": "5abb326055429966062416e7",
+      "question": "Ruddles Brewery is owned by a pub retailer and brewer based in what city?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Ruddles Brewery is owned by Greene King, which is based in Bury St Edmunds, Suffolk, England [2]."
+    },
+    {
+      "id": "5a8ef1e35542995a26add57a",
+      "question": "The creator of the Lisa Simpson character was born in what year?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 0.0,
+      "faithfulness_full_c2000": 0.0,
+      "full_answer_c2000": "The creator of the Lisa Simpson character, Matt Groening, was born in 1954 [1]."
+    },
+    {
+      "id": "5adf03b35542993a75d263d3",
+      "question": "Where is the international airport which Eagle Aviation wet lease operations were based in located ",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The international airport where Eagle Aviation's wet lease operations were based is located in Paris, France, at Charles de Gaulle Airport [1][3]."
+    },
+    {
+      "id": "5a88d745554299206df2b378",
+      "question": "What occupation was shared by David Yates and Pietro Germi?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 0.5,
+      "faithfulness_full_c2000": 0.6666666666666666,
+      "full_answer_c2000": "David Yates and Pietro Germi both shared the occupation of filmmaker, with Germi also being an actor and screenwriter, while Yates is specifically noted as a director [2][1]."
+    },
+    {
+      "id": "5ab3bacc55429969a97a8197",
+      "question": "Who sang lead vocals on the Oasis hit single which had an acoustic debut in drummer Tony McCarroll's last concert ? ",
+      "faithfulness_baseline_c2000": 0.6666666666666666,
+      "faithfulness_hybrid_c2000": 0.6666666666666666,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Noel Gallagher sang lead vocals on the Oasis hit single \"Don't Look Back in Anger,\" which had an acoustic debut in Tony McCarroll's last concert [1][4]."
+    },
+    {
+      "id": "5a7f244255429934daa2fcec",
+      "question": "St. John's College, Belize offers an education in a tradition in which what three subjects were the core?",
+      "faithfulness_baseline_c2000": 0.5,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "St. John's College, Belize offers an education in a tradition in which grammar, logic, and rhetoric were the core [3]."
+    },
+    {
+      "id": "5ac39f7b554299218029dbe7",
+      "question": "Robert Earl Holding owned an oil company that was originally founded by who?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Robert Earl Holding owned Sinclair Oil Corporation, which was originally founded by Harry F. Sinclair [3]."
+    },
+    {
+      "id": "5a810d7655429903bc27b915",
+      "question": "What instrument does Duff McKagan play on Macy Gray's single, Kissed It?",
+      "faithfulness_baseline_c2000": 0.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Duff McKagan plays the bass on Macy Gray's single \"Kissed It\" [1]."
+    },
+    {
+      "id": "5ae4cb2f55429960a22e01e8",
+      "question": "Which American popular music and country music singer recorded J. D. Souther song ",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 0.5,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Linda Ronstadt recorded a song written by J. D. Souther [2]."
+    },
+    {
+      "id": "5adf1c3f5542993a75d263ec",
+      "question": "In which six Western European territories have Celtic languages or cultural traits survived?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The six Western European territories where Celtic languages or cultural traits have survived are Brittany, Cornwall, Ireland, Isle of Man, Scotland, and Wales [2]."
+    },
+    {
+      "id": "5ab61140554299110f2199d7",
+      "question": "Who is known for composing  American Beauty: Original Motion Picture Score and many other film scores?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Thomas Newman is known for composing *American Beauty: Original Motion Picture Score* and many other film scores [1][2]."
+    },
+    {
+      "id": "5a738fe855429908901be2fb",
+      "question": "What film was written and directed by Joby Harold with music written by Samuel Sim?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "The film \"Awake\" was written and directed by Joby Harold with music written by Samuel Sim [2][1]."
+    },
+    {
+      "id": "5adcc3ed5542994d58a2f6c4",
+      "question": "What group did Carlene LeFevre and Rich LeFevre form in Brooklyn, New York City?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Carlene LeFevre and Rich LeFevre formed the \"First Family of Competitive Eating\" [1][2]."
+    },
+    {
+      "id": "5ae5ffbb5542996de7b71ad4",
+      "question": "Michaël Llodra of France, called \"the best volleyer on tour\", defeated Juan Martín del Potro a professional of what nationality?",
+      "faithfulness_baseline_c2000": 1.0,
+      "faithfulness_hybrid_c2000": 1.0,
+      "faithfulness_full_c2000": 1.0,
+      "full_answer_c2000": "Juan Martín del Potro is an Argentinian professional tennis player [2]."
+    }
+  ]
+}

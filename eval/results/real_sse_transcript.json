@@ -1,0 +1,207 @@
+[
+  {
+    "event": "status",
+    "data": {
+      "stage": "route_intent",
+      "route": "kb_only"
+    }
+  },
+  {
+    "event": "status",
+    "data": {
+      "stage": "parallel_retrieve",
+      "round": 1,
+      "evidence_count": 4
+    }
+  },
+  {
+    "event": "status",
+    "data": {
+      "stage": "check_sufficiency",
+      "passed": true,
+      "reason": "已有证据明确提供了2025 Q4云基础设施事业部的营收为142.8亿元，毛利率为41.2%。"
+    }
+  },
+  {
+    "event": "citations",
+    "data": {
+      "citations": [
+        {
+          "ref_id": 1,
+          "source": "2025_Q4_云基础设施财报.md",
+          "heading_path": [
+            "2025 Q4 云基础设施事业部财务研报",
+            "1. 经营业绩概览"
+          ],
+          "score": 0.9998,
+          "channels": [
+            "dense",
+            "bm25"
+          ],
+          "snippet": "# 2025 Q4 云基础设施事业部财务研报\n\n## 1. 经营业绩概览\n\n2025 年第四季度，云基础设施事业部实现营收 142.8 亿元，同比增长 28.4%，毛利率提升至 41.2%。\n核心增长来自企业级大模型推理集群（代号 CLUSTER-A9000）以及行业知识库 SaaS 订阅。\n\n## 2. 分季度财务指标明细\n\n| 季度 | 营收(亿元) | 同比增长 | 毛利率 | GPU集群利用率 | 推理P95首字延迟 |\n| -"
+        },
+        {
+          "ref_id": 2,
+          "source": "2025_中国AI云推理行业对比简报.md",
+          "heading_path": [
+            "2025 中国 AI 云推理行业对比简报",
+            "1. 行业增速与毛利均值"
+          ],
+          "score": 0.8941,
+          "channels": [
+            "dense",
+            "bm25"
+          ],
+          "snippet": "# 2025 中国 AI 云推理行业对比简报\n\n## 1. 行业增速与毛利均值\n\n2025 年第四季度，国内头部云厂商 AI 算力与推理业务平均营收同比增速为 19.5%，行业平均毛利率为 34.0%。\n采用混合检索（Dense + BM25 + Reranker）的企业知识库产品，其多跳问答忠实度（Faithfulness）普遍比单路向量方案高 18 至 25 个百分点。\n\n## 2. 主流协议生态\n\n2025 下半年起，Model "
+        },
+        {
+          "ref_id": 3,
+          "source": "CLUSTER-A9000_推理集群架构白皮书.md",
+          "heading_path": [
+            "CLUSTER-A9000 企业级大模型推理集群架构白皮书",
+            "2. 检索与缓存参数"
+          ],
+          "score": 0.0001,
+          "channels": [
+            "dense"
+          ],
+          "snippet": "# CLUSTER-A9000 企业级大模型推理集群架构白皮书\n\n## 1. 模型与部署拓扑\n\nCLUSTER-A9000 采用双卡 RTX 4090 / A100 混部架构，基于 vLLM 0.6.4 的 PagedAttention 技术提升显存利用率。\n在线推理默认部署三套核心服务：\n- 主对话模型：Qwen2.5-14B-Instruct（端口 8000）\n- 稠密向量模型：BAAI/bge-m3（端口 8002，1024 维归"
+        },
+        {
+          "ref_id": 4,
+          "source": "企业知识库SLA与安全合规规范.md",
+          "heading_path": [
+            "企业知识库 SLA 与安全合规规范",
+            "2. 数据隔离与引用溯源"
+          ],
+          "score": 0.0001,
+          "channels": [
+            "dense"
+          ],
+          "snippet": "# 企业知识库 SLA 与安全合规规范\n\n## 1. 服务可用性与延迟 SLA\n\n企业版 DeepResearch 引擎需满足核心接口 99.95% 月度可用性。\n流式问答接口（POST /api/v1/research/stream）要求禁用反向代理缓冲（X-Accel-Buffering: no），首字延迟 TTFT P95 需低于 400ms。\n\n## 2. 数据隔离与引用溯源\n\n所有研报生成结论必须附带 `[ref]` 行内引用"
+        }
+      ]
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "2025 "
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "Q4 "
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "云"
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "基础设施"
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "营收"
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "为"
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": " "
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "142.8 "
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "亿元"
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "，毛利率"
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "为"
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": " "
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "41.2% "
+    }
+  },
+  {
+    "event": "token",
+    "data": {
+      "content": "[1]。"
+    }
+  },
+  {
+    "event": "done",
+    "data": {
+      "thread_id": "warmup",
+      "iterations": 1,
+      "citation_count": 4,
+      "answer_length": 41,
+      "trace": {
+        "trace_name": "deep_research_sse",
+        "thread_id": "warmup",
+        "total_duration_ms": 2497.83,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "spans": [
+          {
+            "name": "route_intent",
+            "duration_ms": 0.01
+          },
+          {
+            "name": "parallel_retrieve",
+            "duration_ms": 83.21,
+            "round": 1
+          },
+          {
+            "name": "check_sufficiency",
+            "duration_ms": 1368.85,
+            "round": 1
+          },
+          {
+            "name": "generate_answer_stream",
+            "duration_ms": 1045.17
+          }
+        ]
+      }
+    }
+  }
+]
